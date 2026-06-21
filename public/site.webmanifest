@@ -1,0 +1,17 @@
+{
+  "name": "Kavieshwara M — AI Automation Developer",
+  "short_name": "Kavie",
+  "description": "I build AI automation systems that save businesses 20+ hours a week.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
